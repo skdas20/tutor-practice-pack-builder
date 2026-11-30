@@ -1,0 +1,1 @@
+{"name":"tutor-practice-pack-builder","version":"1.0.0","private":true,"type":"module","scripts":{"lint":"node --check site/app.js && node --check site/model.js","test":"node --test","build":"node build.mjs"}}

@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Write or paste question, hint, and answer rows. Review the student worksheet and download the answer key separately."><title>Tutor Practice Pack Builder</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script>
+</head><body><main><header><p class="eyebrow">Teaching workbench</p><h1>Make practice from your notes.</h1><p>Write or paste question, hint, and answer rows. Review the student worksheet and download the answer key separately.</p></header>
+<div class="grid">
+<section class="panel editor">
+<h2>Prepare the material</h2>
+<label for="title">Worksheet title</label><input id="title" maxlength="120" placeholder="Geometry warm-up">
+<label for="entries">Question, hint, and answer rows</label>
+<p id="format">One exercise per line. Separate question, optional hint, and answer with a vertical bar (|). Use two bars when the hint is blank.</p>
+<textarea id="entries" rows="8" maxlength="16000" aria-describedby="format" placeholder="What is a right angle? | Picture a square corner. | Exactly 90 degrees."></textarea>
+<div class="actions"><button id="build">Build pack</button><button id="sample" class="secondary">Load example</button></div>
+</section>
+<section class="panel"><h2>Student worksheet</h2><div id="worksheet"><p>Build the pack to preview the student copy.</p></div>
+<div class="actions"><button id="student" disabled>Download worksheet</button><button id="key" class="secondary" disabled>Download answer key</button><button id="print" class="secondary" disabled>Print worksheet</button></div></section>
+</div><p id="status" role="status"></p>
+<footer><label><input id="show-credit" type="checkbox" checked> Show template credit</label>
+<a id="credit" href="https://github.com/skdas20/tutor-practice-pack-builder">Built with tutor-practice-pack-builder by skdas20</a></footer>
+</main></body></html>

@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+:root{--paper:#f3f2ec;--ink:#212821;--muted:#4d584e;--accent:#275f4b;--border:#b9c6b9;--panel:#fffffc}
+body{background:var(--paper);color:var(--ink);margin:0;font:1rem/1.55 system-ui,sans-serif}
+main{max-width:68rem;margin:auto;padding:clamp(1.3rem,5.5vw,4rem) 1.15rem 2rem}
+header{margin-bottom:1.65rem}
+header p{max-width:45rem;color:var(--muted)}
+.eyebrow{font-size:.85rem;text-transform:uppercase;letter-spacing:.13em;font-weight:750;color:var(--accent)}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.1}
+h1{font-size:clamp(2.8rem,7vw,5rem);letter-spacing:-.045em;margin:.45rem 0}
+h2{font-size:1.75rem;margin:.1rem 0 .9rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.panel{background:var(--panel);padding:1.2rem;border:1px solid var(--border);border-radius:.65rem;min-width:0}
+label{font-weight:650}
+input:not([type=checkbox]),textarea,select{font:inherit;color:inherit;width:100%;padding:.48rem .65rem;margin:.22rem 0 .68rem;border:1px solid var(--border);border-radius:.35rem;background:var(--panel)}
+textarea{resize:vertical}
+button{font:inherit;font-weight:700;background:var(--accent);color:white;border:1px solid var(--accent);border-radius:.35rem;padding:.48rem .7rem;cursor:pointer}
+button.secondary{background:var(--panel);color:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-radius:.35rem;padding:.8rem}
+li,td{overflow-wrap:anywhere}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem;color:var(--muted)}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#status:empty{display:none}
+@media(max-width:46rem){.grid{grid-template-columns:1fr}}
+@media print{body{background:white}.grid{display:block}header,footer,.editor,.actions,#status{display:none!important}.panel{border:0;padding:0}pre{background:white}}
+:root{--paper:#f4edf7;--ink:#30243c;--muted:#5c496c;--accent:#643a79;--border:#ceaed8}
+#worksheet li{margin-bottom:1rem}
+#worksheet details{margin:.4rem 0}
+@media print{#worksheet summary{display:none}#worksheet details:not([open])>:not(summary){display:block}}

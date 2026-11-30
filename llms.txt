@@ -1,0 +1,8 @@
+# Tutor Practice Pack Builder
+
+> Turn teacher-reviewed question, hint, and answer rows into a printable worksheet and separate answer key.
+
+- [Live demo](https://skdas20.github.io/tutor-practice-pack-builder/)
+- [Source and quick start](https://github.com/skdas20/tutor-practice-pack-builder)
+
+No account is needed. MIT licensed. Build and test with Node.js 24.
